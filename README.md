@@ -4,6 +4,8 @@
 
 Jun Huang, Junyang Zhang, Zijie Yue, Bingkun Wang, Yong Luo, and Miaojing Shi.
 
+Our paper is available on [arXiv](https://arxiv.org/abs/2611.04472).
+
 This repository implements explicit visual object grounding for video reasoning segmentation. `EVOG` is the repository shorthand for the framework. Qwen2.5-VL generates an enclosing box and seven points, refines the points through dialogue, and aligns original and auxiliary queries during training. SAM2 decodes spatial prompts, and Cutie propagates masks from three selected keyframes. Queries referring to multiple instances use their union as the target.
 
 ## Installation
